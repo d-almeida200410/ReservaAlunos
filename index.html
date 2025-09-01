@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Espera - Alunos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- Firebase App (o core do Firebase) -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <!-- Firebase Firestore -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+</head>
+<body>
+
+  <header>
+    <img src="img/logo.png" alt="Logo do Reforço">
+    <h1>Cadastro - Lista de Espera</h1>
+  </header>
+
+  <div class="form-container">
+    <form id="cadastroForm">
+      <label for="nomeAluno">Nome do Aluno:</label>
+      <input type="text" id="nomeAluno" required>
+
+      <label for="telefone">Telefone:</label>
+      <input type="tel" id="telefone" required placeholder="(99) 99999-9999" maxlength="15">
+
+      <label for="responsavel">Nome do Responsável:</label>
+      <input type="text" id="responsavel" required>
+
+      <button type="submit">Cadastrar</button>
+    </form>
+  </div>
+
+  <div class="list-container">
+    <h2>Lista de Espera</h2>
+    <ul id="listaEspera"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
